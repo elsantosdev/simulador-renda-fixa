@@ -1,0 +1,2 @@
+[console_scripts]
+simulador = src.cli:main

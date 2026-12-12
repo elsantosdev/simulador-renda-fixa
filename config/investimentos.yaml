@@ -1,0 +1,73 @@
+macro:
+  taxa_cdi_anual: 13.65              # Referência anual em %
+  tr_mensal: 0.1689                  # Taxa Referencial mensal em %
+  taxa_custodia_b3_anual: 0.20       # Custódia B3 em % a.a. (Tesouro Direto)
+
+ir_regressivo_meses:
+  - ate_meses: 6
+    aliquota: 22.5
+  - ate_meses: 12
+    aliquota: 20.0
+  - ate_meses: 24
+    aliquota: 17.5
+  - ate_meses: 9999
+    aliquota: 15.0
+
+modalidades:
+  poupanca:
+    nome: "Poupança"
+    isento_ir: true
+    rendimento_mensal_pct: 0.67
+
+  cdb_100_cdi:
+    nome: "CDB 100% CDI"
+    isento_ir: false
+    percentual_cdi: 100.0
+
+  tesouro_selic:
+    nome: "Tesouro Selic"
+    isento_ir: false
+    percentual_cdi: 100.0
+    taxa_adm_anual_pct: 0.0
+
+fiis_referencia:
+  - ticker: "MXRF11"
+    nome: "Maxi Renda"
+    cotacao_base: 8.76
+    dividend_yield_anual_pct: 13.53
+  - ticker: "KNCR11"
+    nome: "Kinea Rendimentos Imobiliários"
+    cotacao_base: 102.26
+    dividend_yield_anual_pct: 13.28
+  - ticker: "ALZR11"
+    nome: "Alianza Trust Renda Imobiliária"
+    cotacao_base: 100.00
+    dividend_yield_anual_pct: 10.24
+  - ticker: "GGRC11"
+    nome: "GGR Covepi Renda"
+    cotacao_base: 10.50
+    dividend_yield_anual_pct: 14.85
+  - ticker: "VGIR11"
+    nome: "Valora RE III"
+    cotacao_base: 8.43
+    dividend_yield_anual_pct: 17.68
+  - ticker: "PCIP11"
+    nome: "Vectis Juros Reais"
+    cotacao_base: 63.90
+    dividend_yield_anual_pct: 16.26
+  - ticker: "RECR11"
+    nome: "REC Recebíveis Imobiliários"
+    cotacao_base: 67.48
+    dividend_yield_anual_pct: 15.91
+  - ticker: "SNCI11"
+    nome: "Suno Recebíveis Imobiliários"
+    cotacao_base: 79.48
+    dividend_yield_anual_pct: 15.05
+  - ticker: "VRTA11"
+    nome: "Fator Verità"
+    cotacao_base: 62.60
+    dividend_yield_anual_pct: 16.28
+  - ticker: "CPTS11"
+    nome: "Capitânia Securities II"
+    cotacao_base: 8.20
+    dividend_yield_anual_pct: 12.87
